@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sanAnalisandos-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+#titulo {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#mensagem {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}

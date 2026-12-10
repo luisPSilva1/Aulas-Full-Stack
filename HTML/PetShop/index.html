@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petamigo</title>
+    <link rel="stylesheet" href="/HTML/PetShop/CSS/style.css">
+</head>
+
+<body>
+    <header>
+        <h2>PetAmigo</h2>
+        <nav>
+            <ul>
+                <li><a href="#introducao">Início</a></li>
+                <li><a href="#container">Serviços</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introducao">
+            <article>
+                <div class="texto-intro">
+                    <h1>Seu melhor amigo merece o melhor!</h1>
+                    <p>Cuidamos do seu pet com carinho, atenção e muito amor.</p>
+                    <button>Conheça nossos serviços</button>
+                </div>
+                <img src="/HTML/PetShop/img/9078860.jpg" alt="foto do cão">
+            </article>
+        </section>
+
+        <section id="container">
+            <article class="servicos">
+                <h2>Nossos Serviços</h2>
+                <p>Tudo o que o seu pet precisa em um só lugar.</p>
+            </article>
+
+            <div class="cards-container">
+                <article class="card">
+                    <img src="/HTML/PetShop/img/bath-solid-full.svg" alt="">
+                    <h3>Banho e Tosa</h3>
+                    <p>Higiene e beleza para seu pet</p>
+                </article>
+
+                <article class="card">
+                    <img src="/HTML/PetShop/img/stethoscope-solid-full.svg" alt="">
+                    <h3>Veterinário</h3>
+                    <p>Cuidados para a saúde do seu amigo</p>
+                </article>
+
+                <article class="card">
+                    <img src="/HTML/PetShop/img/dog-solid-full.svg" alt="">
+                    <h3>Hospedagem</h3>
+                    <p>Conforto e segurança durante sua viagem</p>
+                </article>
+
+                <article class="card">
+                    <img src="/HTML/PetShop/img/bone-solid-full.svg" alt="">
+                    <h3>Produtos</h3>
+                    <p>Brinquedos, rações e acessórios</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <article class="sobre-conteudo">
+                <img src="/HTML/PetShop/img/pet-shop-um-negocio-de-sucesso-e-alta-lucratividade-cpt11.jpg" alt="">
+                <div class="sobre-texto">
+                    <h2>Sobre o PetAmigo</h2>
+                    <p>Somos apaixonados por animais e acreditamos que cada pet merece atenção e cuidados especiais.</p>
+                    <p>Nossa missão é oferecer serviços de qualidade em um ambiente acolhedor e seguro.</p>
+                </div>
+            </article>
+        </section>
+        <section id="contato">
+            <form action="arquivo_de_envio" method="post">
+                <h2>Entre em Contato</h2>
+
+                <label for="nome">Nome:</label>
+                <input class="campo" type="text" name="nome" id="nome" required>
+
+                <label for="email">Email:</label>
+                <input class="campo" type="email" name="email" id="email">
+
+                <label for="servico">Serviços:</label>
+                <select class="campo" name="servico" id="servico" required>
+                    <option value="">Selecione</option>
+                    <option value="banho">Banho e/ou Tosa</option>
+                    <option value="veterinario">Veterinário</option>
+                    <option value="hospedagem">Hospedagem</option>
+                    <option value="produtos">Produtos</option>
+                </select>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea class="campo" name="mensagem" id="mensagem" rows="8"></textarea>
+
+                <button class="botao" type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div id="footer-marca">
+            <img src="/HTML/PetShop/img/paw-solid-full.svg" alt="">
+            <p>PetAmigo - cuidando com amor</p>
+        </div>
+        <p>&copy;2026 - Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>

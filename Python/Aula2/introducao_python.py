@@ -1,0 +1,5 @@
+idade = int(input("Digite sua idade: "))
+nota = float(input("Digite sua nota: "))
+print(type(idade))
+print(type(nota))
+print(f"Olá Luís, sua idade é {idade} e sua nota é: {nota}")

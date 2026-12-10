@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetAmigo - Cuidando do seu Pet</title>
+
+    <link rel="stylesheet" href="/HTML/petshop2/CSS/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header id="inicio">
+        <div class="container cabecalho">
+
+            <h1> PetAmigo</h1>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner">
+
+        <div class="container banner-conteudo">
+
+            <div class="banner-texto">
+                <h2>Seu melhor amigo merece o melhor!</h2>
+
+                <p>
+                    Cuidamos do seu pet com carinho,
+                    atenção e muito amor.
+                </p>
+
+                <a href="#servicos" class="botao">
+                    Conheça nossos serviços
+                </a>
+            </div>
+
+            <img src="/petshop/img/5139711.jpg" alt="Cachorro de estimação">
+
+        </div>
+
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao">
+
+        <div class="container">
+
+            <h2 class="titulo">Nossos Serviços</h2>
+
+            <p class="subtitulo">
+                Tudo o que seu pet precisa em um só lugar.
+            </p>
+
+            <div class="lista-cards">
+
+                <article class="card">
+                    <span>🛁</span>
+                    <h3>Banho e Tosa</h3>
+                    <p>
+                        Higiene e beleza para seu pet.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span>🩺</span>
+                    <h3>Veterinário</h3>
+                    <p>
+                        Cuidados para a saúde do seu amigo.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span>🐕</span>
+                    <h3>Hospedagem</h3>
+                    <p>
+                        Conforto e segurança durante sua viagem.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span>🦴</span>
+                    <h3>Produtos</h3>
+                    <p>
+                        Brinquedos, rações e acessórios.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre" class="secao sobre">
+
+        <div class="container sobre-conteudo">
+
+            <img src="/petshop/img/images.jfif" alt="Profissional cuidando de um cachorro">
+
+            <div>
+                <h2>Sobre o PetAmigo</h2>
+
+                <p>
+                    Somos apaixonados por animais e
+                    acreditamos que cada pet merece
+                    atenção e cuidados especiais.
+                </p>
+
+                <p>
+                    Nossa missão é oferecer serviços
+                    de qualidade em um ambiente
+                    acolhedor e seguro.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao">
+
+        <div class="container">
+
+            <h2 class="titulo">Entre em Contato</h2>
+
+            <form>
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="servico">Serviço:</label>
+                <select id="servico" name="servico">
+                    <option value="">Selecione</option>
+                    <option>Banho e Tosa</option>
+                    <option>Veterinário</option>
+                    <option>Hospedagem</option>
+                </select>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+
+                <button type="submit" class="botao">
+                    Enviar Mensagem
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>🐾 PetAmigo - Cuidando com amor</p>
+        <p>© 2026 - Todos os direitos reservados.</p>
+    </footer>

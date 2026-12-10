@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+header {
+    background: linear-gradient(135deg, #1e293b, #172554);
+    text-align: center;
+    padding: 70px 20px;
+    animation: aparecer 1s ease-out;
+}
+
+.etiqueta {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.botao:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #38bdf855;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 280px;
+    transition: border-color 0.3s, box-shadown 0.3s;
+}
+
+.card:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 5px 20px #38bdf820;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #94a3b8;
+}
+
+.area {
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.forma {
+    width: 65px;
+    height: 65px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mudar-cor {
+    transition-property: background-color, border-radius;
+    transition-duration: 0.6s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.mudar-cor:hover {
+    background-color: #b4da38;
+    border-radius: 50%;
+}
+
+.aumentar {
+    transition: transform 0.5s ease;
+}
+
+.aumentar:hover {
+    transform: scale(1.5);
+}
+
+.girar {
+    transition: transform 0.7s ease;
+}
+
+.girar:hover {
+    transform: rotate(180deg);
+}
+
+.deslocar {
+    transition: transform 0.5s ease
+}
+
+.deslocar:hover {
+    transform: translateX(50px);
+}
+
+.inclinar {
+    transition: transform 0.5s ease;
+}
+
+.inclinar:hover {
+    transform: skew(-25deg);
+}
+
+.combinado {
+    transition: transform 0.6s ease, background-color 0.6s;
+}
+
+.combinado:hover {
+    transform: translateY(-15px) rotate(20deg) scale(1.3);
+
+    background-color: #facc15;
+}
+
+.pulsar {
+    background-color: #f472b6;
+    animation-name: pulsacao;
+    animation-duration: 1.5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+@keyframes pulsacao {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.flutuar {
+    background-color: #34d399;
+    animation-name: flutuacao;
+    animation-duration: 1.5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+@keyframes flutuacao {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+
+}
+
+.loading {
+    width: 60px;
+    height: 60px;
+    border: 7px solid #334155;
+    border-top-color: #38bdf8;
+    border-radius: 50%;
+    animation: carregamento 1s linear infinite;
+}
+
+@keyframes carregamento {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.arco-iris {
+    font-size: 18px;
+    animation: cores 4s linear infinite;
+}
+
+@keyframes cores {
+    0% {
+        background-color: #38bdf8;
+    }
+
+    25% {
+        background-color: #f472b6;
+    }
+
+    50% {
+        background-color: #facc15;
+    }
+
+    75% {
+        background-color: #34d399;
+    }
+
+    100% {
+        background-color: #38bdf8;
+    }
+}
+
+.quicar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: orange;
+    animation: pular 1s ease-in infinite alternate;
+}
+
+@keyframes pular {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+.notificar {
+    background-color: #a78bfa;
+    transform-origin: top center;
+    animation: balancar 2s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+@keyframes balancar {
+
+    0%,
+    40%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    10% {
+        transform: rotate(20deg);
+    }
+
+    20% {
+        transform: rotate(-20deg);
+    }
+
+    30% {
+        transform: rotate(10deg);
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.pulsar:hover,
+.flutuar:hover,
+.loading:hover,
+.arco-iris:hover,
+.quicar:hover,
+.notificar:hover {
+    animation-play-state: paused;
+}
+
+footer{
+    background-color: #1e293b;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}

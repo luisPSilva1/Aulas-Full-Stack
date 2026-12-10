@@ -1,0 +1,32 @@
+.first-color { 
+	background: #42b883; 
+}
+	
+.second-color { 
+	background: #347474; 
+}
+
+.third-color { 
+	background: #35495e; 
+}
+
+.fourth-color { 
+	background: #ff7e67; 
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #42b883;
+    
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}

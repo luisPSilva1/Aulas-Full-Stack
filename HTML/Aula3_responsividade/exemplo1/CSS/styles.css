@@ -1,0 +1,185 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+
+/* BANNER */
+
+.banner {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* GRID DE CURSOS */
+
+.cursos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* CARDS */
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 4px 10px #00000015;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.card button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+
+/* SOBRE */
+
+.sobre {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 1024px) {
+    .cursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner h2 {
+        font-size: 2rem;
+    }
+
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .cursos {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        padding: 40px 15px;
+    }
+
+    .banner h2 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+}
