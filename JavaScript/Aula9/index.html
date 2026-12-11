@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Cadastro de Clientes</h1>
+        <p>Preencha suas informações abaixo.</p>
+
+        <form id="formCadastro" novalidate>
+
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome"
+                placeholder="Digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email"
+                placeholder="Digite seu e-mail">
+
+            <label for="idade">Idade</label>
+            <input type="number" id="idade"
+                placeholder="Digite sua idade">
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha"
+                placeholder="Digite sua senha">
+
+            <button type="submit">Cadastrar</button>
+
+            <button type="reset" class="btn-limpar">
+                Limpar campos
+            </button>
+
+        </form>
+
+        <p id="mensagem"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
